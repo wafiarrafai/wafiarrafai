@@ -1,89 +1,116 @@
+
+<div align="center">
+
+<img src="banner.svg" width="100%" alt="Wafi Abdul Wahid Ar Rafai - Data Analytics Portfolio Banner">
+
 # 👋 Hi, I'm Wafi Abdul Wahid Ar Rafai
 
-### Informatics Student | Aspiring Data Analyst | Technology Enthusiast
+### 🎓 Informatics Student | 📊 Aspiring Data Analyst | 💻 Website Development
 
-I'm an Informatics student at **Universitas Jenderal Soedirman** who is interested in data, technology, and software development.
+*Learning to turn data into meaningful insights and building projects along the way.*
 
-Currently, I'm focusing on developing my skills in **Data Analytics**, learning how to transform raw data into meaningful insights, and building projects to apply what I learn.
+[![GitHub](https://img.shields.io/badge/GitHub-wafiarrafai-181717?style=for-the-badge&logo=github)](https://github.com/wafiarrafai)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/)
+
+</div>
 
 ---
 
-## 🎯 What I'm Currently Learning
+## 👨🏻‍💻 About Me
 
-- 📊 Data Analytics & Data Visualization
+- 🎓 Informatics student at **Universitas Jenderal Soedirman**
+- 📊 Interested in **Data Analytics & Data Visualization**
+- 🔍 Exploring how data can help understand problems and support decision-making
+- 💻 Also learning Web Development and Software Development
+- 🚀 Building projects to improve my technical and analytical skills
+
+---
+
+## 🔭 Currently Working On
+
+- 📊 Developing my **Data Analyst Portfolio**
+- 🏠 **RuangKos** — student living data exploration & Tableau dashboard
+- 🤖 **AI Barista Anak Kos** — machine learning-based drink recipe project
+- 💻 Developing web applications using PHP & MySQL
+
+---
+
+## 🌱 Currently Learning
+
+- 📈 Data Analysis with Excel
 - 🗄️ SQL & Database Management
-- 📈 Excel and Tableau
 - 🐍 Python for Data Analysis
-- 💻 Web Development & Software Development
+- 📊 Tableau & Data Visualization
+- 💡 Analytical thinking & data storytelling
 
 ---
 
-## 🛠️ Tools & Technologies
+## 🛠️ Technical Skills
 
-### Data & Analytics
-`Excel` `Tableau` `Python` `SQL`
+### 📊 Data & Analytics
 
-### Programming & Development
-`PHP` `Java` `JavaScript` `HTML` `CSS`
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### Database & Tools
-`MySQL` `Git` `GitHub` `VS Code`
+### 💻 Programming & Web Development
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+### 🗃️ Database & Tools
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
 ## 🚀 Featured Projects
 
 ### 📊 RuangKos — Data Analytics Project
-A data-driven project exploring information relevant to students living away from home, including boarding houses, laundry services, food places, and daily needs around the Grendeng area.
 
-- Data collection and data processing
-- Data cleaning and exploration
-- Descriptive statistics
-- Data visualization using Tableau
+A student-oriented data exploration project covering boarding houses, laundry services, food places, and daily needs around Grendeng.
 
-**Tools:** Excel, Tableau
-
----
+**Tools:** Excel · Tableau
 
 ### ☕ AI Barista Anak Kos
-A machine learning-based drink recipe project that explores how available ingredients can be used to create drink recipes.
 
-**Focus:** Machine Learning & Data Exploration
+A machine learning-based project that explores drink recipe creation using available ingredients.
 
----
+**Focus:** Machine Learning · Data
 
-### 💻 Insightly
-A web-based customer feedback management application designed to manage feedback and ratings.
+### 💬 Insightly
 
-**Tools:** PHP, MySQL, HTML, CSS, JavaScript
+A customer feedback and rating management web application.
 
----
+**Tools:** PHP · MySQL · JavaScript · HTML · CSS
 
-### 🌐 Web Development Projects
-I've also been developing web-based projects to improve my programming, database, and software development skills.
+### 🌐 Other Development Projects
 
----
-
-## 📚 Currently
-
-- 🌱 Improving my Data Analytics skills
-- 📊 Building portfolio projects
-- 💡 Learning through practical projects
-- 🎓 Studying Informatics at Universitas Jenderal Soedirman
+Exploring web development, database implementation, and object-oriented programming through academic and personal projects.
 
 ---
 
-## 📫 Connect With Me
+## 📈 GitHub Stats
 
-- GitHub: [@wafiarrafai](https://github.com/wafiarrafai)
-- LinkedIn: https://www.linkedin.com/in/wafi-abdul-wahid-ar-rafai-764083372/
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=wafiarrafai&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=wafiarrafai&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
 
 ---
 
-⭐ *Learning, building, and growing one project at a time.*
+<div align="center">
 
-## 📈 GitHub Statistics
+### ✨ Learning, Building, and Growing One Project at a Time ✨
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=wafiarrafai&show_icons=true&theme=transparent)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=wafiarrafai&layout=compact&theme=transparent)
+</div>

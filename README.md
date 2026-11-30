@@ -81,3 +81,9 @@ I've also been developing web-based projects to improve my programming, database
 ---
 
 ⭐ *Learning, building, and growing one project at a time.*
+
+## 📈 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=wafiarrafai&show_icons=true&theme=transparent)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=wafiarrafai&layout=compact&theme=transparent)

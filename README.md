@@ -76,7 +76,7 @@ I've also been developing web-based projects to improve my programming, database
 ## 📫 Connect With Me
 
 - GitHub: [@wafiarrafai](https://github.com/wafiarrafai)
-- LinkedIn: *(add your LinkedIn profile link here)*
+- LinkedIn: https://www.linkedin.com/in/wafi-abdul-wahid-ar-rafai-764083372/
 
 ---
 

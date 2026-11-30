@@ -1,0 +1,51 @@
+
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#06111F"/>
+      <stop offset="1" stop-color="#102B46"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#00F5D4"/>
+      <stop offset="1" stop-color="#00B8D9"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+
+  <circle cx="1020" cy="40" r="180" fill="#00D4C7" opacity="0.05"/>
+  <circle cx="1060" cy="250" r="220" fill="#00B8FF" opacity="0.06"/>
+
+  <path d="M0 0H180L0 180V0Z" fill="#00E5D0" opacity="0.9"/>
+  <path d="M1200 300H1030L1200 130V300Z" fill="#00C9E8" opacity="0.8"/>
+  <path d="M860 0L940 0L810 130L860 0Z" fill="#00E5D0" opacity="0.75"/>
+  <path d="M0 250L140 300H0V250Z" fill="#00B8D9" opacity="0.7"/>
+
+  <g opacity="0.15" stroke="#7BEFE6">
+    <path d="M700 50H1120"/>
+    <path d="M700 80H1120"/>
+    <path d="M700 110H1120"/>
+    <path d="M700 140H1120"/>
+    <path d="M700 170H1120"/>
+    <path d="M700 200H1120"/>
+    <path d="M700 230H1120"/>
+  </g>
+
+  <text x="600" y="82" text-anchor="middle" font-family="Arial" font-size="18" letter-spacing="8" fill="#9BB9CD">
+    INFORMATICS STUDENT
+  </text>
+
+  <text x="600" y="145" text-anchor="middle" font-family="Arial" font-weight="bold" font-size="55" letter-spacing="3" fill="#FFFFFF">
+    WAFI AR RAFAI
+  </text>
+
+  <text x="600" y="188" text-anchor="middle" font-family="Arial" font-size="22" letter-spacing="5" fill="#00E5D0">
+    ASPIRING DATA ANALYST
+  </text>
+
+  <text x="600" y="225" text-anchor="middle" font-family="Arial" font-size="16" letter-spacing="2" fill="#A8C1D5">
+    DATA  •  INSIGHTS  •  TECHNOLOGY
+  </text>
+
+  <rect x="450" y="250" width="300" height="3" rx="2" fill="url(#cyan)"/>
+</svg>
